@@ -11,6 +11,8 @@
 
 *Error metrics for machine-learning forecasts, built on instantaneous dynamical indices, that show whether a forecast keeps the dynamics of the system it predicts.*
 
+---
+
 This repository contains the Python code and Jupyter notebooks supporting the manuscript "Dynamical Error Metrics in Machine Learning Forecasts," which introduces the use of instantaneous dynamical indices for evaluating machine learning forecasts, introducing error metrics mirroring the one commonly used in the field.
 
 ## Summary
