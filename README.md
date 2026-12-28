@@ -1,3 +1,10 @@
+<a href="https://www.mathexlab.com/software/#dyem">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo.svg" alt="DyEM, a MathEXLab package" height="72">
+  </picture>
+</a>
+
 # DyEM: Dynamical Error Metrics 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)  ![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg) ![Lightning](https://img.shields.io/badge/Lightning-2.2+-blueviolet?logo=lightning)
 
