@@ -9,7 +9,7 @@ vit_pytorch
 optuna
 xarray
 matplotlib
-tqbm
+tqdm
 
 # --------- di --------- #
 scipy
