@@ -6,7 +6,10 @@
 </a>
 
 # DyEM: Dynamical Error Metrics 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)  ![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg) ![Lightning](https://img.shields.io/badge/Lightning-2.2+-blueviolet?logo=lightning)
+[![Paper](https://img.shields.io/badge/paper-Chaos%20Solitons%20Fractals%202025-blue)](https://doi.org/10.1016/j.chaos.2025.117376)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/MathEXLab/DyEM/blob/main/LICENSE)
+
+*Error metrics for machine-learning forecasts, built on instantaneous dynamical indices, that show whether a forecast keeps the dynamics of the system it predicts.*
 
 This repository contains the Python code and Jupyter notebooks supporting the manuscript "Dynamical Error Metrics in Machine Learning Forecasts," which introduces the use of instantaneous dynamical indices for evaluating machine learning forecasts, introducing error metrics mirroring the one commonly used in the field.
 
